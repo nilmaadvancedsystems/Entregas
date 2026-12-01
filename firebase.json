@@ -11,7 +11,8 @@
       "firestore.rules",
       "firestore.indexes.json",
       "dados-do-escritorio/**",
-      "scripts/**"
+      "scripts/**",
+      "android/**"
     ],
     "rewrites": [
       {
